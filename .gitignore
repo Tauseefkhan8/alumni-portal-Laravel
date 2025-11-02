@@ -1,8 +1,14 @@
+# Logs and system files
 *.log
 .DS_Store
+Thumbs.db
+
+# Environment files
 .env
 .env.backup
 .env.production
+
+# IDE / Editor settings
 .phpactor.json
 .phpunit.result.cache
 /.fleet
@@ -11,14 +17,30 @@
 /.phpunit.cache
 /.vscode
 /.zed
-/auth.json
+/.vagrant
+
+# Laravel and dependencies
+/vendor
 /node_modules
 /public/build
 /public/hot
 /public/storage
 /storage/*.key
 /storage/pail
-/vendor
+
+# Homestead and other configs
 Homestead.json
 Homestead.yaml
-Thumbs.db
+
+# Laravel 4 specific
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/storage
+public_html/hot
+
+# Other
+auth.json
+npm-debug.log
+yarn-error.log
